@@ -27,6 +27,11 @@
         android:layout_height="wrap_content"
         android:text="Каталог моделей"
         android:layout_marginTop="24dp" />
+    <Button
+        android:id="@+id/clientServicesButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Услуги ателье" />
 
     <Button
         android:id="@+id/createRequestButton"
