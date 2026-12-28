@@ -73,6 +73,9 @@
         <activity
             android:name=".ReceiverOrderDetailsActivity"
             android:exported="false" />
+        <activity
+            android:name=".ServicesActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
