@@ -84,6 +84,11 @@ class RegisterActivity : AppCompatActivity() {
             return
         }
 
+        if (!EmailValidator.isValid(email)) {
+            registerErrorText.text = "Введите корректный адрес электронной почты"
+            return
+        }
+
         sendCodeButton.isEnabled = false
         registerErrorText.text = "Отправка кода..."
 
@@ -136,6 +141,11 @@ class RegisterActivity : AppCompatActivity() {
             code.isEmpty()
         ) {
             registerErrorText.text = "Заполните обязательные поля"
+            return
+        }
+
+        if (!EmailValidator.isValid(email)) {
+            registerErrorText.text = "Введите корректный адрес электронной почты"
             return
         }
 

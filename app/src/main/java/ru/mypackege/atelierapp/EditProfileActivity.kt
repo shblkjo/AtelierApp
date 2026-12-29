@@ -111,6 +111,13 @@ class EditProfileActivity : AppCompatActivity() {
             return
         }
 
+        val email = emailEdit.text.toString().trim()
+
+        if (email.isNotEmpty() && !EmailValidator.isValid(email)) {
+            statusText.text = "Введите корректный адрес электронной почты"
+            return
+        }
+
         val token = tokenManager.getValidToken()
 
         if (token == null) {
@@ -122,7 +129,7 @@ class EditProfileActivity : AppCompatActivity() {
             lastName = lastName,
             firstName = firstName,
             middleName = middleNameEdit.text.toString().trim().ifEmpty { null },
-            email = emailEdit.text.toString().trim().ifEmpty { null },
+            email = email.ifEmpty { null },
             phone = phoneEdit.text.toString().trim().ifEmpty { null }
         )
 

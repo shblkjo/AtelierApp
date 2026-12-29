@@ -161,16 +161,4 @@ class ReceiverOrderDetailsActivity : AppCompatActivity() {
                 }
             })
     }
-
-    private fun getStatusName(status: String): String {
-        return when (status) {
-            "NEW" -> "Новый"
-            "IN_PROGRESS" -> "В работе"
-            "FITTING" -> "Примерка"
-            "READY" -> "Готов"
-            "ISSUED" -> "Выдан"
-            "CANCELLED" -> "Отменён"
-            else -> status
-        }
-    }
 }

@@ -600,11 +600,6 @@ class ReceiverOrderFormActivity : AppCompatActivity() {
             })
     }
 
-    fun parsePrice(value: String): Double? {
-        if (value.isBlank()) return 0.0
-        return value.replace(",", ".").toDoubleOrNull()
-    }
-
     private fun setSpinner(
         spinner: Spinner,
         values: List<ReceiverUserOption>
