@@ -18,6 +18,12 @@ import ru.mypackege.atelierapp.data.model.CutterOrder
 import ru.mypackege.atelierapp.data.model.CutterStatus
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
 
+/**
+ * Экран детального просмотра заказа закройщиком.
+ *
+ * Отображает информацию о заказе, позволяет открыть
+ * технологический паспорт и изменить статус заказа.
+ */
 class CutterOrderDetailsActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager

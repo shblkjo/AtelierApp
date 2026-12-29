@@ -14,7 +14,12 @@ import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.auth.ProfileResponse
 import ru.mypackege.atelierapp.data.model.auth.ProfileUpdateRequest
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран редактирования профиля текущего пользователя.
+ *
+ * Загружает личные данные с сервера, валидирует поля
+ * и отправляет изменения на обновление профиля.
+ */
 class EditProfileActivity : AppCompatActivity() {
 
     private lateinit var lastNameEdit: EditText

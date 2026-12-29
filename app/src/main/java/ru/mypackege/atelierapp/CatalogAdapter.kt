@@ -8,7 +8,12 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import ru.mypackege.atelierapp.data.model.CatalogItem
-
+/**
+ * Адаптер списка моделей каталога для RecyclerView.
+ *
+ * Отображает изображение, название, описание,
+ * характеристики и базовую стоимость изделия.
+ */
 class CatalogAdapter(
     private var items: List<CatalogItem>
 ) : RecyclerView.Adapter<CatalogAdapter.CatalogViewHolder>() {

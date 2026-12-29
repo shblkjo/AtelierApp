@@ -5,7 +5,12 @@ import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import ru.mypackege.atelierapp.data.local.TokenManager
-
+/**
+ * Главный экран закройщика.
+ *
+ * Позволяет перейти к списку назначенных заказов
+ * или выполнить выход из аккаунта.
+ */
 class CutterHomeActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager

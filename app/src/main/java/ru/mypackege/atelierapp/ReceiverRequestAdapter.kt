@@ -7,7 +7,12 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.data.model.ReceiverRequest
-
+/**
+ * Адаптер списка заявок клиентов для RecyclerView.
+ *
+ * Выводит данные заявки, управляет доступностью кнопки
+ * оформления и передаёт выбранную заявку в обработчик.
+ */
 class ReceiverRequestAdapter(
     private val requests: List<ReceiverRequest>,
     private val onOpenClick: (ReceiverRequest) -> Unit

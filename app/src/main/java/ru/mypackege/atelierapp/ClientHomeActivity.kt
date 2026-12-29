@@ -5,7 +5,12 @@ import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import ru.mypackege.atelierapp.data.local.TokenManager
-
+/**
+ * Главный экран клиента ателье.
+ *
+ * Предоставляет переход к профилю, каталогу моделей,
+ * услугам, оформлению заявки, списку заказов и выходу.
+ */
 class ClientHomeActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager
@@ -41,6 +46,13 @@ class ClientHomeActivity : AppCompatActivity() {
             val intent = Intent(this, MainActivity::class.java)
             intent.putExtra("fromClient", true)
             startActivity(intent)
+        }
+
+        // Услуги ателье
+        findViewById<Button>(R.id.clientServicesButton).setOnClickListener {
+            startActivity(
+                Intent(this, ServicesActivity::class.java)
+            )
         }
 
         // Оформить заявку

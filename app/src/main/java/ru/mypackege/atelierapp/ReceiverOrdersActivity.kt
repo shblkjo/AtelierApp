@@ -16,7 +16,12 @@ import retrofit2.Response
 import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.Order
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран списка всех заказов для приёмщика.
+ *
+ * Загружает заказы при возврате на экран и открывает
+ * детальное окно выбранного заказа.
+ */
 class ReceiverOrdersActivity : AppCompatActivity() {
 
     private lateinit var recyclerView: RecyclerView

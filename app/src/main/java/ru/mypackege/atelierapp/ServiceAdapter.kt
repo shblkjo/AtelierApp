@@ -7,7 +7,11 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.data.model.Service
-
+/**
+ * Адаптер списка услуг ателье для RecyclerView.
+ *
+ * Выводит название, описание и стоимость каждой услуги.
+ */
 class ServiceAdapter(
     private var items: List<Service>
 ) : RecyclerView.Adapter<ServiceAdapter.ServiceViewHolder>() {

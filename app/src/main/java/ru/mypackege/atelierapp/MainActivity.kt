@@ -14,7 +14,12 @@ import retrofit2.Response
 import ru.mypackege.atelierapp.data.model.CatalogItem
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
 import android.content.Intent
-
+/**
+ * Главный экран каталога моделей ателье.
+ *
+ * Загружает список изделий с сервера, обрабатывает ошибки
+ * и предоставляет переход ко входу или регистрации.
+ */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var catalogAdapter: CatalogAdapter

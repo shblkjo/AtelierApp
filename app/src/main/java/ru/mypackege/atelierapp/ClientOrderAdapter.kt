@@ -7,7 +7,12 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.R
 import ru.mypackege.atelierapp.data.model.Order
-
+/**
+ * Адаптер списка заказов клиента для RecyclerView.
+ *
+ * Выводит номер заказа, статус, срок готовности
+ * и итоговую стоимость.
+ */
 class ClientOrderAdapter(
     private var orders: List<Order>
 ) : RecyclerView.Adapter<ClientOrderAdapter.OrderViewHolder>() {

@@ -15,6 +15,12 @@ import ru.mypackege.atelierapp.data.model.auth.ChangePasswordRequest
 import ru.mypackege.atelierapp.data.remote.MessageResponse
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
 
+/**
+ * Экран смены пароля текущего пользователя.
+ *
+ * Проверяет корректность введённых данных и отправляет
+ * запрос на обновление пароля на сервер.
+ */
 class ChangePasswordActivity : AppCompatActivity() {
 
     private lateinit var currentPasswordEdit: EditText

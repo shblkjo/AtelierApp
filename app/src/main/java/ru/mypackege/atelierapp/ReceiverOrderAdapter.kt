@@ -7,7 +7,12 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.data.model.Order
-
+/**
+ * Адаптер списка заказов приёмщика для RecyclerView.
+ *
+ * Отображает участников, тип, стоимость, статус и примечания
+ * заказа, а также обрабатывает переход к деталям.
+ */
 class ReceiverOrderAdapter(
     private var orders: List<Order>,
     private val onDetailsClick: (Order) -> Unit

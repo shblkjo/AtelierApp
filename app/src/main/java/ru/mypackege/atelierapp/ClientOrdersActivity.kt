@@ -15,6 +15,12 @@ import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
 
+/**
+ * Экран списка заказов авторизованного клиента.
+ *
+ * Загружает заказы с сервера и отображает их статус,
+ * срок готовности и стоимость.
+ */
 class ClientOrdersActivity : AppCompatActivity() {
 
     private lateinit var progressBar: ProgressBar

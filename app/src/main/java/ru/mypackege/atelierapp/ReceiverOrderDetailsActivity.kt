@@ -13,7 +13,12 @@ import retrofit2.Response
 import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.Order
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран детального просмотра заказа приёмщиком.
+ *
+ * Показывает состав, стоимость и статус заказа, а также
+ * позволяет выдать готовый заказ клиенту.
+ */
 class ReceiverOrderDetailsActivity : AppCompatActivity() {
 
     private lateinit var order: Order

@@ -15,7 +15,12 @@ import retrofit2.Response
 import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.Service
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран списка доступных услуг ателье.
+ *
+ * Загружает активные услуги с сервера, отображает их
+ * и поддерживает повторную попытку при ошибке.
+ */
 class ServicesActivity : AppCompatActivity() {
 
     private lateinit var serviceAdapter: ServiceAdapter

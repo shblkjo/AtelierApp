@@ -15,7 +15,12 @@ import retrofit2.Response
 import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.auth.ProfileResponse
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран просмотра профиля авторизованного пользователя.
+ *
+ * Отображает контактные данные и открывает экраны
+ * редактирования профиля или смены пароля.
+ */
 class ProfileActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager

@@ -19,7 +19,12 @@ import ru.mypackege.atelierapp.CutterHomeActivity
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
-
+/**
+ * Экран входа пользователя в приложение.
+ *
+ * Выполняет аутентификацию, сохраняет токен и открывает
+ * главный экран в соответствии с ролью пользователя.
+ */
 class LoginActivity : AppCompatActivity() {
 
     private lateinit var usernameEditText: EditText

@@ -12,7 +12,12 @@ import ru.mypackege.atelierapp.data.remote.RetrofitClient
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
-
+/**
+ * Экран оформления заявки клиента на пошив или ремонт.
+ *
+ * Позволяет выбрать услугу или модель каталога, рассчитать
+ * примерную стоимость и отправить заявку на сервер.
+ */
 class RequestFormActivity : AppCompatActivity() {
 
     private lateinit var serviceSpinner: Spinner

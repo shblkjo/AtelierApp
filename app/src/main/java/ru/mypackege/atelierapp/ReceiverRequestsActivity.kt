@@ -10,7 +10,12 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
-
+/**
+ * Экран списка заявок клиентов для приёмщика заказов.
+ *
+ * Загружает заявки с сервера и открывает форму оформления
+ * заказа для выбранной заявки.
+ */
 class ReceiverRequestsActivity : AppCompatActivity() {
 
     private lateinit var progressBar: ProgressBar

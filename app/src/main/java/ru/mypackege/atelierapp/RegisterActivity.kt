@@ -19,7 +19,12 @@ import ru.mypackege.atelierapp.ClientHomeActivity
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
-
+/**
+ * Экран регистрации нового клиента ателье.
+ *
+ * Отправляет код подтверждения на e-mail, проверяет
+ * данные формы, регистрирует аккаунт и сохраняет токен.
+ */
 class RegisterActivity : AppCompatActivity() {
 
     private lateinit var lastNameEditText: EditText

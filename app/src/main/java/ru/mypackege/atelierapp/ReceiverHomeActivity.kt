@@ -5,7 +5,12 @@ import android.os.Bundle
 import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import ru.mypackege.atelierapp.data.local.TokenManager
-
+/**
+ * Главный экран приёмщика заказов.
+ *
+ * Предоставляет доступ к заявкам клиентов, списку заказов,
+ * форме оформления заказа и выходу из аккаунта.
+ */
 class ReceiverHomeActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager

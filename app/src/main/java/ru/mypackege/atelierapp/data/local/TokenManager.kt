@@ -2,6 +2,12 @@ package ru.mypackege.atelierapp.data.local
 import android.content.Context
 import ru.mypackege.atelierapp.data.model.auth.AuthResponse
 
+/**
+ * Класс для управления JWT-токеном пользователя.
+ *
+ * Обеспечивает сохранение, получение и удаление токена
+ * с использованием SharedPreferences.
+ */
 class TokenManager(context: Context) {
 
     private val preferences = context.getSharedPreferences(

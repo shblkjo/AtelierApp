@@ -3,6 +3,10 @@ package ru.mypackege.atelierapp.data.remote
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
+/**
+ * Обеспечивает настройку Retrofit для взаимодействия
+ * мобильного приложения с серверным REST API.
+ */
 object RetrofitClient {
 
     const val BASE_URL = "http://127.0.0.1:8080/"

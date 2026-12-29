@@ -15,6 +15,12 @@ import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.CutterOrder
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
 
+/**
+ * Экран списка заказов, назначенных закройщику.
+ *
+ * Загружает заказы при открытии и возврате на экран,
+ * а также открывает подробности выбранного заказа.
+ */
 class CutterOrdersActivity : AppCompatActivity() {
 
     private lateinit var recyclerView: RecyclerView

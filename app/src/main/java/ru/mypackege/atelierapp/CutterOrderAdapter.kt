@@ -7,7 +7,12 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import ru.mypackege.atelierapp.data.model.CutterOrder
-
+/**
+ * Адаптер списка заказов закройщика для RecyclerView.
+ *
+ * Отображает данные заказа, локализованный статус
+ * и обрабатывает нажатие для открытия деталей.
+ */
 class CutterOrderAdapter(
     private var orders: List<CutterOrder>,
     private val onOpenClick: (CutterOrder) -> Unit

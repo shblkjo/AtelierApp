@@ -13,7 +13,12 @@ import ru.mypackege.atelierapp.data.local.TokenManager
 import ru.mypackege.atelierapp.data.model.*
 import ru.mypackege.atelierapp.data.remote.RetrofitClient
 import java.util.Calendar
-
+/**
+ * Экран оформления нового заказа приёмщиком.
+ *
+ * Загружает справочники, поддерживает переключение между
+ * ремонтом и пошивом, предзаполняет данные заявки и создаёт заказ.
+ */
 class ReceiverOrderFormActivity : AppCompatActivity() {
 
     private lateinit var token: String
@@ -595,7 +600,7 @@ class ReceiverOrderFormActivity : AppCompatActivity() {
             })
     }
 
-    private fun parsePrice(value: String): Double? {
+    fun parsePrice(value: String): Double? {
         if (value.isBlank()) return 0.0
         return value.replace(",", ".").toDoubleOrNull()
     }

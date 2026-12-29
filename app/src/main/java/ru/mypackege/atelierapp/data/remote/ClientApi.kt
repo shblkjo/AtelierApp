@@ -11,8 +11,6 @@ import retrofit2.http.Header
 import retrofit2.http.POST
 
 interface ClientApi {
-
-
     @GET("api/services")
     fun getServices(
         @Header("Authorization") token: String

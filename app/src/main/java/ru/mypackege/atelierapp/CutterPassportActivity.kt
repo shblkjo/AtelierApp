@@ -26,7 +26,13 @@ import java.util.Calendar
 import android.widget.ImageView
 import com.bumptech.glide.Glide
 
-
+/**
+ * Экран просмотра и редактирования технологического
+ * паспорта заказа закройщиком.
+ *
+ * Позволяет работать с мерками, материалами, особенностями
+ * фигуры, заметками и техническими рисунками.
+ */
 class CutterPassportActivity : AppCompatActivity() {
 
     private lateinit var tokenManager: TokenManager
