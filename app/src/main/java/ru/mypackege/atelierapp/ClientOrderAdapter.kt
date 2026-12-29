@@ -5,12 +5,12 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import ru.mypackege.atelierapp.R
 import ru.mypackege.atelierapp.data.model.Order
+
 /**
  * Адаптер списка заказов клиента для RecyclerView.
  *
- * Выводит номер заказа, статус, срок готовности
+ * Выводит название модели или услуги, статус, срок готовности
  * и итоговую стоимость.
  */
 class ClientOrderAdapter(
@@ -34,8 +34,14 @@ class ClientOrderAdapter(
     override fun onBindViewHolder(holder: OrderViewHolder, position: Int) {
         val order = orders[position]
 
-        holder.number.text = "Заказ № ${order.orderNumber}"
-        holder.status.text = "Статус: ${order.status}"
+        val orderTitle = when {
+            !order.catalogItemTitle.isNullOrBlank() -> order.catalogItemTitle
+            !order.serviceName.isNullOrBlank() -> order.serviceName
+            else -> "Заказ № ${order.orderNumber}"
+        }
+
+        holder.number.text = orderTitle
+        holder.status.text = "Статус: ${getStatusName(order.status.name)}"
         holder.readyDate.text = "Срок готовности: ${order.readyDate ?: "Не указан"}"
         holder.price.text = "Стоимость: ${order.totalPrice} руб."
     }
